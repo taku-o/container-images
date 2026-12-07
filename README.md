@@ -13,6 +13,12 @@ container machine run -n dev
 
 - Built for `container machine`. Create a machine and log in right away
 
+## Images
+
+| Image | Base | Containerfile |
+|---|---|---|
+| `ghcr.io/taku-o/ubuntu-24.04:latest` | `ubuntu:24.04` | `ubuntu-24_04` |
+
 ## Quick Start
 
 Install Apple container with Homebrew.
@@ -26,12 +32,6 @@ container machine run -n dev
 ```
 
 `container machine run` boots the machine if it is stopped, then opens a login shell.
-
-## Images
-
-| Image | Base | Containerfile |
-|---|---|---|
-| `ghcr.io/taku-o/ubuntu-24.04:latest` | `ubuntu:24.04` | `ubuntu-24_04` |
 
 ## Managing Machines
 

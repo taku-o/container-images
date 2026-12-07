@@ -13,6 +13,12 @@ container machine run -n dev
 
 - `container machine` 用のイメージ。マシンを作ればそのままログインして使える
 
+## 提供イメージ
+
+| イメージ | ベース | Containerfile |
+|---|---|---|
+| `ghcr.io/taku-o/ubuntu-24.04:latest` | `ubuntu:24.04` | `ubuntu-24_04` |
+
 ## クイックスタート
 
 Apple container は Homebrew でインストールできる。
@@ -26,12 +32,6 @@ container machine run -n dev
 ```
 
 `container machine run` は、マシンが止まっていれば起動してからログインシェルを開く。
-
-## 提供イメージ
-
-| イメージ | ベース | Containerfile |
-|---|---|---|
-| `ghcr.io/taku-o/ubuntu-24.04:latest` | `ubuntu:24.04` | `ubuntu-24_04` |
 
 ## マシンの操作
 
