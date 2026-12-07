@@ -17,7 +17,7 @@ container machine run -n dev
 
 | イメージ | ベース | Containerfile |
 |---|---|---|
-| `ghcr.io/taku-o/ubuntu-24.04:latest` | `ubuntu:24.04` | `ubuntu-24_04` |
+| [`ghcr.io/taku-o/ubuntu-24.04:latest`](https://github.com/users/taku-o/packages/container/package/ubuntu-24.04) | `ubuntu:24.04` | `ubuntu-24_04` |
 
 ## クイックスタート
 
