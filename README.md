@@ -12,10 +12,6 @@ container machine run -n dev
 ## Features
 
 - Built for `container machine`. Create a machine and log in right away
-- systemd included. Manage services with `systemctl`
-- Ships with OpenSSH server, network tools, `sudo`, and `vim`
-- `unminimize`d, so `man` pages and the rest work just like a regular Ubuntu install
-- Published on GitHub Container Registry (`ghcr.io`). Just `pull` and go
 
 ## Quick Start
 
@@ -37,28 +33,6 @@ container machine run -n dev
 |---|---|---|
 | `ghcr.io/taku-o/ubuntu-24.04:latest` | `ubuntu:24.04` | `ubuntu-24_04` |
 
-## Ubuntu 24.04 Image Contents
-
-### Packages
-
-| Purpose | Packages |
-|---|---|
-| init | `systemd`, `dbus` |
-| Remote login | `openssh-server` |
-| Networking | `net-tools`, `iproute2`, `iputils-ping`, `curl`, `wget` |
-| Editor / docs | `vim-tiny`, `man` |
-| Privileges | `sudo` |
-
-### Configuration
-
-| Item | Setting |
-|---|---|
-| systemd default target | `multi-user.target` |
-| Masked units | `dev-hugepages.mount`, `sys-fs-fuse-connections.mount`, `systemd-update-utmp.service`, `systemd-tmpfiles-setup.service`, `console-getty.service` |
-| Disabled units | `networkd-dispatcher.service` |
-| machine-id | `/etc/machine-id` and `/var/lib/dbus/machine-id` are empty, so each machine gets its own ID |
-| sshd | `AcceptEnv LANG LC_*` is commented out, so the host's locale settings are not carried over |
-
 ## Managing Machines
 
 ```bash
@@ -75,19 +49,6 @@ container machine set -n dev cpus=4 memory=8G
 container machine stop dev
 container machine delete dev
 ```
-
-## Building and Publishing
-
-```bash
-make
-```
-
-`make` (or `make ubuntu-24_04`) runs the following steps in order:
-
-1. Build the image from `ubuntu-24_04` (`taku-o/ubuntu-24.04:latest`)
-2. Tag it as `ghcr.io/taku-o/ubuntu-24.04:latest`
-3. Log in to `ghcr.io`
-4. Push it to `ghcr.io`
 
 ## Requirements
 
